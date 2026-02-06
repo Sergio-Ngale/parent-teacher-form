@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Parent Teacher Conference Form</title>
+   <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+   <main class="container">
+      <header>
+         <h1 class="title">Parent Teacher Conference Form</h1>
+         <p class="description center">Please fill out the form below to help schedule your parent-teacher conference.
+         </p>
+      </header>
+      <form>
+
+         <fieldset>
+            <legend>Student Information</legend>
+            <label 
+            for="student-name">Full Name: 
+         </label>
+            <input 
+            type="text" 
+            id="student-name" 
+            placeholder="E.g., Jane Doe" 
+            required />
+            <label 
+            for="grade">Student Grade: 
+         </label>
+            <input 
+            type="number" 
+            id="grade" 
+            placeholder="E.g., 4" 
+            required />
+         </fieldset>
+         <fieldset>
+
+            <legend>Preferred Contact Method</legend>
+            <p class="contact-row">
+               <label class="contact-phone">
+                  <input 
+                  type="radio" 
+                  name="contact-method" 
+                  value="phone" 
+                  checked>
+                  Phone:
+               </label>
+               <input 
+               type="tel"
+               id="phoneInput" 
+               name="phone" 
+               placeholder="E.g., 671777383">
+            </p>
+            <p class="contact-row">
+               <label class="contact-email">
+                  <input 
+                  type="radio" 
+                  name="contact-method" 
+                  value="email">
+                  Email:
+               </label>
+               <input 
+               type="email"
+               id="emailInput"
+               name="email"  
+               placeholder="E.g., name@email.com">
+            </p>
+
+            <legend>Additional Notes</legend>
+            <label 
+            for="notes">Any specific concerns or topics you'd like to discuss?
+            </label>
+            <textarea 
+            id="notes" 
+            name="notes" 
+            rows="4" 
+            cols="50">
+         </textarea>
+         </fieldset>
+         <button class="submit-btn" type="submit">Submit button</button>
+      </form>
+   </main>
+   <script src="./script.js"></script>
+</body>
+</html>
